@@ -1,4 +1,4 @@
-package com.realestatemanagement.utility;
+package com.smartpropertysolution.utility;
 
 import java.time.Instant;
 import java.time.LocalDate;

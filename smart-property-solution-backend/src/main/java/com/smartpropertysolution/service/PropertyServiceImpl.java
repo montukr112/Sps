@@ -1,4 +1,4 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.List;
 import java.util.Optional;
@@ -6,10 +6,10 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.PropertyDao;
-import com.realestatemanagement.entity.Location;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.dao.PropertyDao;
+import com.smartpropertysolution.entity.Location;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.User;
 
 @Service
 public class PropertyServiceImpl implements PropertyService {

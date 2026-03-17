@@ -1,6 +1,6 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
-import com.realestatemanagement.entity.FacilityDetail;
+import com.smartpropertysolution.entity.FacilityDetail;
 
 public interface FacilityDetailService {
 

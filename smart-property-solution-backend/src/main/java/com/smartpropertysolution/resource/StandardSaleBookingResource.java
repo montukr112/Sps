@@ -1,4 +1,4 @@
-package com.realestatemanagement.resource;
+package com.smartpropertysolution.resource;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -15,25 +15,25 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
 
-import com.realestatemanagement.dao.PropertyNegotiationDao;
-import com.realestatemanagement.dao.PropertySaleInquiryDao;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.CreateNegotiationRequest;
-import com.realestatemanagement.dto.OwnerReplyNegotiationRequest;
-import com.realestatemanagement.dto.PropertySaleInquiryResponse;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.PropertyNegotiation;
-import com.realestatemanagement.entity.PropertySaleInquiry;
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.service.PropertyService;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.BookingPaymentStatus;
-import com.realestatemanagement.utility.Constants.PropertyDealStatus;
-import com.realestatemanagement.utility.Constants.PropertyInquiryStatus;
-import com.realestatemanagement.utility.Constants.PropertyNegotiationOfferStatus;
-import com.realestatemanagement.utility.Constants.PropertySoldStatus;
-import com.realestatemanagement.utility.Constants.UserRole;
-import com.realestatemanagement.utility.Helper;
+import com.smartpropertysolution.dao.PropertyNegotiationDao;
+import com.smartpropertysolution.dao.PropertySaleInquiryDao;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.CreateNegotiationRequest;
+import com.smartpropertysolution.dto.OwnerReplyNegotiationRequest;
+import com.smartpropertysolution.dto.PropertySaleInquiryResponse;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.PropertyNegotiation;
+import com.smartpropertysolution.entity.PropertySaleInquiry;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.service.PropertyService;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.BookingPaymentStatus;
+import com.smartpropertysolution.utility.Constants.PropertyDealStatus;
+import com.smartpropertysolution.utility.Constants.PropertyInquiryStatus;
+import com.smartpropertysolution.utility.Constants.PropertyNegotiationOfferStatus;
+import com.smartpropertysolution.utility.Constants.PropertySoldStatus;
+import com.smartpropertysolution.utility.Constants.UserRole;
+import com.smartpropertysolution.utility.Helper;
 
 @Component
 public class StandardSaleBookingResource {
@@ -52,7 +52,7 @@ public class StandardSaleBookingResource {
 	@Autowired
 	private PropertySaleInquiryDao propertySaleInquiryDao;
 
-	@Value("${com.realestatemanagement.property.sale.token}")
+	@Value("${com.smartpropertysolution.property.sale.token}")
 	private BigDecimal tokenAmountToPay;
 
 	public ResponseEntity<CommonApiResponse> initiateSaleNegotiation(CreateNegotiationRequest request) {

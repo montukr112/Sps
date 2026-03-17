@@ -1,4 +1,4 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -16,7 +16,7 @@ import org.springframework.web.multipart.MultipartFile;
 @Component
 public class StorageServiceImpl implements StorageService {
 
-	@Value("${com.realestatemanagement.image.folder.path}")
+	@Value("${com.smartpropertysolution.image.folder.path}")
 	private String BASEPATH;
 
 	@Override

@@ -1,4 +1,4 @@
-package com.realestatemanagement.entity;
+package com.smartpropertysolution.entity;
 
 import java.util.ArrayList;
 import java.util.List;

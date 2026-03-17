@@ -1,10 +1,10 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.PropertySharedRoomBedDetailDao;
-import com.realestatemanagement.entity.PropertySharedRoomBedDetail;
+import com.smartpropertysolution.dao.PropertySharedRoomBedDetailDao;
+import com.smartpropertysolution.entity.PropertySharedRoomBedDetail;
 
 @Service
 public class PropertySharedRoomBedDetailServiceImpl implements PropertySharedRoomBedDetailService {

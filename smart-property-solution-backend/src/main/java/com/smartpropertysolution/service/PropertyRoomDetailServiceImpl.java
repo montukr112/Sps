@@ -1,12 +1,12 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.PropertyRoomDetailDao;
-import com.realestatemanagement.entity.PropertyRoomDetail;
+import com.smartpropertysolution.dao.PropertyRoomDetailDao;
+import com.smartpropertysolution.entity.PropertyRoomDetail;
 
 @Service
 public class PropertyRoomDetailServiceImpl implements PropertyRoomDetailService {

@@ -1,4 +1,4 @@
-package com.realestatemanagement.resource;
+package com.smartpropertysolution.resource;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,14 +11,14 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
 
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.LocationResponseDto;
-import com.realestatemanagement.entity.Location;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.exception.LocationSaveFailedException;
-import com.realestatemanagement.service.LocationService;
-import com.realestatemanagement.service.PropertyService;
-import com.realestatemanagement.utility.Constants.ActiveStatus;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.LocationResponseDto;
+import com.smartpropertysolution.entity.Location;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.exception.LocationSaveFailedException;
+import com.smartpropertysolution.service.LocationService;
+import com.smartpropertysolution.service.PropertyService;
+import com.smartpropertysolution.utility.Constants.ActiveStatus;
 
 @Component
 public class LocationResource {

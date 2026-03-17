@@ -1,10 +1,10 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.OwnerDao;
-import com.realestatemanagement.entity.Owner;
+import com.smartpropertysolution.dao.OwnerDao;
+import com.smartpropertysolution.entity.Owner;
 
 @Service
 public class OwnerServiceImpl implements OwnerService {

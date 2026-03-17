@@ -1,4 +1,4 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import java.util.ArrayList;
 import java.util.List;

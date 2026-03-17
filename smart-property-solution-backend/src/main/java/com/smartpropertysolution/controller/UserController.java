@@ -1,4 +1,4 @@
-package com.realestatemanagement.controller;
+package com.smartpropertysolution.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -13,17 +13,17 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.RegisterUserRequestDto;
-import com.realestatemanagement.dto.UserExtraDetailRequest;
-import com.realestatemanagement.dto.UserLoginRequest;
-import com.realestatemanagement.dto.UserLoginResponse;
-import com.realestatemanagement.dto.UserProfileDataUpdateRequest;
-import com.realestatemanagement.dto.UserResponseDto;
-import com.realestatemanagement.dto.UserWalletUpdateResponse;
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.pg.RazorPayPaymentResponse;
-import com.realestatemanagement.resource.UserResource;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.RegisterUserRequestDto;
+import com.smartpropertysolution.dto.UserExtraDetailRequest;
+import com.smartpropertysolution.dto.UserLoginRequest;
+import com.smartpropertysolution.dto.UserLoginResponse;
+import com.smartpropertysolution.dto.UserProfileDataUpdateRequest;
+import com.smartpropertysolution.dto.UserResponseDto;
+import com.smartpropertysolution.dto.UserWalletUpdateResponse;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.pg.RazorPayPaymentResponse;
+import com.smartpropertysolution.resource.UserResource;
 import com.razorpay.RazorpayException;
 
 import io.swagger.v3.oas.annotations.Operation;

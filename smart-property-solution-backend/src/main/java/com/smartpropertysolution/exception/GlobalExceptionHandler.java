@@ -1,11 +1,11 @@
-package com.realestatemanagement.exception;
+package com.smartpropertysolution.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-import com.realestatemanagement.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.CommonApiResponse;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {

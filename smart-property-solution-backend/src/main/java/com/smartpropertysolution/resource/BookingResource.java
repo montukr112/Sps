@@ -1,4 +1,4 @@
-package com.realestatemanagement.resource;
+package com.smartpropertysolution.resource;
 
 import java.time.LocalDateTime;
 import java.time.ZoneId;
@@ -13,26 +13,26 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
 
-import com.realestatemanagement.dto.BookPgRoomRequest;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.PropertyBookingResponse;
-import com.realestatemanagement.entity.BookingPayment;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.PropertyBooking;
-import com.realestatemanagement.entity.PropertyRoomDetail;
-import com.realestatemanagement.entity.PropertySharedRoomBedDetail;
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.service.BookingPaymentService;
-import com.realestatemanagement.service.PropertyBookingService;
-import com.realestatemanagement.service.PropertyRoomDetailService;
-import com.realestatemanagement.service.PropertyService;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.BookingPaymentStatus;
-import com.realestatemanagement.utility.Constants.BookingPaymentType;
-import com.realestatemanagement.utility.Constants.BookingStatus;
-import com.realestatemanagement.utility.Constants.PropertyRoomType;
-import com.realestatemanagement.utility.Constants.UserRole;
-import com.realestatemanagement.utility.Helper;
+import com.smartpropertysolution.dto.BookPgRoomRequest;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.PropertyBookingResponse;
+import com.smartpropertysolution.entity.BookingPayment;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.PropertyBooking;
+import com.smartpropertysolution.entity.PropertyRoomDetail;
+import com.smartpropertysolution.entity.PropertySharedRoomBedDetail;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.service.BookingPaymentService;
+import com.smartpropertysolution.service.PropertyBookingService;
+import com.smartpropertysolution.service.PropertyRoomDetailService;
+import com.smartpropertysolution.service.PropertyService;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.BookingPaymentStatus;
+import com.smartpropertysolution.utility.Constants.BookingPaymentType;
+import com.smartpropertysolution.utility.Constants.BookingStatus;
+import com.smartpropertysolution.utility.Constants.PropertyRoomType;
+import com.smartpropertysolution.utility.Constants.UserRole;
+import com.smartpropertysolution.utility.Helper;
 
 @Component
 public class BookingResource {

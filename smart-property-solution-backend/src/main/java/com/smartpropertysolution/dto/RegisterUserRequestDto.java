@@ -1,8 +1,8 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import org.springframework.beans.BeanUtils;
 
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.User;
 
 import lombok.Data;
 

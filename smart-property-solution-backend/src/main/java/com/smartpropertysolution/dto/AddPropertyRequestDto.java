@@ -1,4 +1,4 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import org.springframework.web.multipart.MultipartFile;
 

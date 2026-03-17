@@ -1,4 +1,4 @@
-package com.realestatemanagement.pg;
+package com.smartpropertysolution.pg;
 
 public class Theme {
 	private String color;

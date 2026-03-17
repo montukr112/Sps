@@ -1,10 +1,10 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import java.math.BigDecimal;
 
 import org.springframework.beans.BeanUtils;
 
-import com.realestatemanagement.entity.PropertyRoomDetail;
+import com.smartpropertysolution.entity.PropertyRoomDetail;
 
 import lombok.Data;
 

@@ -1,10 +1,10 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.GuestDao;
-import com.realestatemanagement.entity.Guest;
+import com.smartpropertysolution.dao.GuestDao;
+import com.smartpropertysolution.entity.Guest;
 
 @Service
 public class GuestServiceImpl implements GuestService {

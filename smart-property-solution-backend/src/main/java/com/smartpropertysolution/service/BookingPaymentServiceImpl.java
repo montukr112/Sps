@@ -1,12 +1,12 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.BookingPaymentDao;
-import com.realestatemanagement.entity.BookingPayment;
+import com.smartpropertysolution.dao.BookingPaymentDao;
+import com.smartpropertysolution.entity.BookingPayment;
 
 @Service
 public class BookingPaymentServiceImpl implements BookingPaymentService {

@@ -1,4 +1,4 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 public interface PgTransactionService {
 

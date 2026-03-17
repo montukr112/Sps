@@ -1,4 +1,4 @@
-package com.realestatemanagement.pg;
+package com.smartpropertysolution.pg;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;

@@ -1,4 +1,4 @@
-package com.realestatemanagement.filter;
+package com.smartpropertysolution.filter;
 
 import java.io.IOException;
 
@@ -10,8 +10,8 @@ import org.springframework.security.web.authentication.WebAuthenticationDetailsS
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
-import com.realestatemanagement.config.CustomUserDetailsService;
-import com.realestatemanagement.utility.JwtUtils;
+import com.smartpropertysolution.config.CustomUserDetailsService;
+import com.smartpropertysolution.utility.JwtUtils;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

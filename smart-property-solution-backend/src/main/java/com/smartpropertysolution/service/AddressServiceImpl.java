@@ -1,12 +1,12 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.AddressDao;
-import com.realestatemanagement.entity.Address;
+import com.smartpropertysolution.dao.AddressDao;
+import com.smartpropertysolution.entity.Address;
 
 @Service
 public class AddressServiceImpl implements AddressService {

@@ -8,11 +8,11 @@
 		<version>3.3.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.realestatemanagement</groupId>
-	<artifactId>real-estate-management-backend</artifactId>
+	<groupId>com.smartpropertysolution</groupId>
+	<artifactId>smart-property-solution-backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>real-estate-management-backend</name>
-	<description>Real Estate Management System backend using Spring Boot</description>
+	<name>smart-property-solution-backend</name>
+	<description>Smart Property Solution backend using Spring Boot</description>
 	<url/>
 	<licenses>
 		<license/>

@@ -1,6 +1,6 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
-import com.realestatemanagement.entity.Guest;
+import com.smartpropertysolution.entity.Guest;
 
 public interface GuestService {
 

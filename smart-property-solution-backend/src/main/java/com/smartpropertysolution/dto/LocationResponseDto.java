@@ -1,9 +1,9 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import com.realestatemanagement.entity.Location;
+import com.smartpropertysolution.entity.Location;
 
 import lombok.Data;
 

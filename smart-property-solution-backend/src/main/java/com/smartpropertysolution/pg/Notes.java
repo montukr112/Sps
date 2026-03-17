@@ -1,4 +1,4 @@
-package com.realestatemanagement.pg;
+package com.smartpropertysolution.pg;
 
 public class Notes {
 	private String address;

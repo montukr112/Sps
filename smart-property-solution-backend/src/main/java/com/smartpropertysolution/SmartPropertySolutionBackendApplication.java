@@ -8,15 +8,15 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.ActiveStatus;
-import com.realestatemanagement.utility.Constants.UserRole;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.ActiveStatus;
+import com.smartpropertysolution.utility.Constants.UserRole;
 
 @SpringBootApplication
-public class RealEstateManagementBackendApplication implements CommandLineRunner {
+public class SmartPropertySolutionBackendApplication implements CommandLineRunner {
 
-	private final Logger LOG = LoggerFactory.getLogger(RealEstateManagementBackendApplication.class);
+	private final Logger LOG = LoggerFactory.getLogger(SmartPropertySolutionBackendApplication.class);
 
 	@Autowired
 	private UserService userService;
@@ -25,7 +25,7 @@ public class RealEstateManagementBackendApplication implements CommandLineRunner
 	private PasswordEncoder passwordEncoder;
 
 	public static void main(String[] args) {
-		SpringApplication.run(RealEstateManagementBackendApplication.class, args);
+		SpringApplication.run(SmartPropertySolutionBackendApplication.class, args);
 	}
 
 	@Override

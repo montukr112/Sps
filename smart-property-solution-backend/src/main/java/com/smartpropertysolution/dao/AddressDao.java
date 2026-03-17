@@ -1,9 +1,9 @@
-package com.realestatemanagement.dao;
+package com.smartpropertysolution.dao;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.realestatemanagement.entity.Address;
+import com.smartpropertysolution.entity.Address;
 
 @Repository
 public interface AddressDao extends JpaRepository<Address, Integer> {

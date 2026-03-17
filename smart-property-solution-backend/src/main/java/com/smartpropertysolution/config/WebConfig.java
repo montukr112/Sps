@@ -1,4 +1,4 @@
-package com.realestatemanagement.config;
+package com.smartpropertysolution.config;
 
 import java.util.Arrays;
 

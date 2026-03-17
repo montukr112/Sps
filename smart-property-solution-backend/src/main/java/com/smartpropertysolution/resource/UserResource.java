@@ -1,4 +1,4 @@
-package com.realestatemanagement.resource;
+package com.smartpropertysolution.resource;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -22,39 +22,39 @@ import org.springframework.stereotype.Component;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.realestatemanagement.dao.PgTransactionDao;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.RegisterUserRequestDto;
-import com.realestatemanagement.dto.UserDto;
-import com.realestatemanagement.dto.UserExtraDetailRequest;
-import com.realestatemanagement.dto.UserLoginRequest;
-import com.realestatemanagement.dto.UserLoginResponse;
-import com.realestatemanagement.dto.UserProfileDataUpdateRequest;
-import com.realestatemanagement.dto.UserResponseDto;
-import com.realestatemanagement.dto.UserWalletUpdateResponse;
-import com.realestatemanagement.entity.Address;
-import com.realestatemanagement.entity.Guest;
-import com.realestatemanagement.entity.Owner;
-import com.realestatemanagement.entity.PgTransaction;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.exception.UserSaveFailedException;
-import com.realestatemanagement.pg.Notes;
-import com.realestatemanagement.pg.Prefill;
-import com.realestatemanagement.pg.RazorPayPaymentRequest;
-import com.realestatemanagement.pg.RazorPayPaymentResponse;
-import com.realestatemanagement.pg.Theme;
-import com.realestatemanagement.service.AddressService;
-import com.realestatemanagement.service.GuestService;
-import com.realestatemanagement.service.OwnerService;
-import com.realestatemanagement.service.PropertyService;
-import com.realestatemanagement.service.StorageService;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.ActiveStatus;
-import com.realestatemanagement.utility.Constants.PaymentGatewayTxnStatus;
-import com.realestatemanagement.utility.Constants.PaymentGatewayTxnType;
-import com.realestatemanagement.utility.Constants.UserRole;
-import com.realestatemanagement.utility.JwtUtils;
+import com.smartpropertysolution.dao.PgTransactionDao;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.RegisterUserRequestDto;
+import com.smartpropertysolution.dto.UserDto;
+import com.smartpropertysolution.dto.UserExtraDetailRequest;
+import com.smartpropertysolution.dto.UserLoginRequest;
+import com.smartpropertysolution.dto.UserLoginResponse;
+import com.smartpropertysolution.dto.UserProfileDataUpdateRequest;
+import com.smartpropertysolution.dto.UserResponseDto;
+import com.smartpropertysolution.dto.UserWalletUpdateResponse;
+import com.smartpropertysolution.entity.Address;
+import com.smartpropertysolution.entity.Guest;
+import com.smartpropertysolution.entity.Owner;
+import com.smartpropertysolution.entity.PgTransaction;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.exception.UserSaveFailedException;
+import com.smartpropertysolution.pg.Notes;
+import com.smartpropertysolution.pg.Prefill;
+import com.smartpropertysolution.pg.RazorPayPaymentRequest;
+import com.smartpropertysolution.pg.RazorPayPaymentResponse;
+import com.smartpropertysolution.pg.Theme;
+import com.smartpropertysolution.service.AddressService;
+import com.smartpropertysolution.service.GuestService;
+import com.smartpropertysolution.service.OwnerService;
+import com.smartpropertysolution.service.PropertyService;
+import com.smartpropertysolution.service.StorageService;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.ActiveStatus;
+import com.smartpropertysolution.utility.Constants.PaymentGatewayTxnStatus;
+import com.smartpropertysolution.utility.Constants.PaymentGatewayTxnType;
+import com.smartpropertysolution.utility.Constants.UserRole;
+import com.smartpropertysolution.utility.JwtUtils;
 import com.razorpay.Order;
 import com.razorpay.RazorpayClient;
 import com.razorpay.RazorpayException;
@@ -100,10 +100,10 @@ public class UserResource {
 	@Autowired
 	private PgTransactionDao pgTransactionDao;
 
-	@Value("${com.realestatemanagement.paymentGateway.razorpay.key}")
+	@Value("${com.smartpropertysolution.paymentGateway.razorpay.key}")
 	private String razorPayKey;
 
-	@Value("${com.realestatemanagement.paymentGateway.razorpay.secret}")
+	@Value("${com.smartpropertysolution.paymentGateway.razorpay.secret}")
 	private String razorPaySecret;
 
 	public ResponseEntity<CommonApiResponse> registerAdmin(RegisterUserRequestDto registerRequest) {

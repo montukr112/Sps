@@ -1,4 +1,4 @@
-package com.realestatemanagement.entity;
+package com.smartpropertysolution.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

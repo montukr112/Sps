@@ -1,4 +1,4 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.List;
 import java.util.Optional;
@@ -6,8 +6,8 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.LocationDao;
-import com.realestatemanagement.entity.Location;
+import com.smartpropertysolution.dao.LocationDao;
+import com.smartpropertysolution.entity.Location;
 
 @Service
 public class LocationServiceImpl implements LocationService {

@@ -1,4 +1,4 @@
-package com.realestatemanagement.resource;
+package com.smartpropertysolution.resource;
 
 import java.util.List;
 
@@ -10,16 +10,16 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
 
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.entity.BookingPayment;
-import com.realestatemanagement.entity.PropertyBooking;
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.service.BookingPaymentService;
-import com.realestatemanagement.service.PropertyBookingService;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.BookingPaymentStatus;
-import com.realestatemanagement.utility.Constants.UserRole;
-import com.realestatemanagement.utility.Helper;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.entity.BookingPayment;
+import com.smartpropertysolution.entity.PropertyBooking;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.service.BookingPaymentService;
+import com.smartpropertysolution.service.PropertyBookingService;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.BookingPaymentStatus;
+import com.smartpropertysolution.utility.Constants.UserRole;
+import com.smartpropertysolution.utility.Helper;
 
 @Component
 public class BookingPaymentResource {

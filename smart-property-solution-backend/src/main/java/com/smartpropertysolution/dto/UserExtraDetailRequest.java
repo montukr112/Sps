@@ -1,10 +1,10 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import org.springframework.beans.BeanUtils;
 import org.springframework.web.multipart.MultipartFile;
 
-import com.realestatemanagement.entity.Guest;
-import com.realestatemanagement.entity.Owner;
+import com.smartpropertysolution.entity.Guest;
+import com.smartpropertysolution.entity.Owner;
 
 import lombok.Data;
 

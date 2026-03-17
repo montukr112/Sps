@@ -1,6 +1,6 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
-import com.realestatemanagement.entity.Address;
+import com.smartpropertysolution.entity.Address;
 
 public interface AddressService {
 	

@@ -1,6 +1,6 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
-import com.realestatemanagement.entity.BookingPayment;
+import com.smartpropertysolution.entity.BookingPayment;
 
 public interface BookingPaymentService {
 

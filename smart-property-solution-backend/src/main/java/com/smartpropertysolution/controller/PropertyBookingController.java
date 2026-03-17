@@ -1,4 +1,4 @@
-package com.realestatemanagement.controller;
+package com.smartpropertysolution.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -11,10 +11,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.realestatemanagement.dto.BookPgRoomRequest;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.PropertyBookingResponse;
-import com.realestatemanagement.resource.BookingResource;
+import com.smartpropertysolution.dto.BookPgRoomRequest;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.PropertyBookingResponse;
+import com.smartpropertysolution.resource.BookingResource;
 
 import io.swagger.v3.oas.annotations.Operation;
 

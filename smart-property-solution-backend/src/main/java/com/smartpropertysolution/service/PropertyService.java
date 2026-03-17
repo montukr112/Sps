@@ -1,10 +1,10 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.List;
 
-import com.realestatemanagement.entity.Location;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.Location;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.User;
 
 public interface PropertyService {
 

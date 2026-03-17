@@ -1,13 +1,13 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
 import java.math.BigDecimal;
 
 import org.springframework.beans.BeanUtils;
 
-import com.realestatemanagement.entity.Address;
-import com.realestatemanagement.entity.Guest;
-import com.realestatemanagement.entity.Owner;
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.Address;
+import com.smartpropertysolution.entity.Guest;
+import com.smartpropertysolution.entity.Owner;
+import com.smartpropertysolution.entity.User;
 
 import lombok.Data;
 

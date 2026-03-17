@@ -1,4 +1,4 @@
-package com.realestatemanagement.config;
+package com.smartpropertysolution.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -23,7 +23,7 @@ public class SwaggerConfig {
 				.name("Apache 2.0")
 				.url("http://springdoc.org")))
 				.externalDocs(new ExternalDocumentation().description("Pg Management")
-				.url("https://realestatemanagement.com"));
+				.url("https://smartpropertysolution.com"));
 	}
 	
 	

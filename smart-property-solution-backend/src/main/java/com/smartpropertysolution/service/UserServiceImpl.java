@@ -1,4 +1,4 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.List;
 import java.util.Optional;
@@ -6,8 +6,8 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.realestatemanagement.dao.UserDao;
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.dao.UserDao;
+import com.smartpropertysolution.entity.User;
 
 @Service
 public class UserServiceImpl implements UserService {

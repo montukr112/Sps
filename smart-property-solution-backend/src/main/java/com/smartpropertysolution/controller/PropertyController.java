@@ -1,4 +1,4 @@
-package com.realestatemanagement.controller;
+package com.smartpropertysolution.controller;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -13,12 +13,12 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.realestatemanagement.dto.AddPropertyFacilityRequest;
-import com.realestatemanagement.dto.AddPropertyRequestDto;
-import com.realestatemanagement.dto.AddPropertyRoomDetailRequest;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.PropertyResponse;
-import com.realestatemanagement.resource.PropertyResource;
+import com.smartpropertysolution.dto.AddPropertyFacilityRequest;
+import com.smartpropertysolution.dto.AddPropertyRequestDto;
+import com.smartpropertysolution.dto.AddPropertyRoomDetailRequest;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.PropertyResponse;
+import com.smartpropertysolution.resource.PropertyResource;
 
 import io.swagger.v3.oas.annotations.Operation;
 import jakarta.servlet.http.HttpServletResponse;

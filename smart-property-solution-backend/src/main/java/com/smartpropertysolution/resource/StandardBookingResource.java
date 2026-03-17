@@ -1,4 +1,4 @@
-package com.realestatemanagement.resource;
+package com.smartpropertysolution.resource;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
@@ -14,22 +14,22 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
 
-import com.realestatemanagement.dao.StandardRentBookingDao;
-import com.realestatemanagement.dao.StandardRentPaymentDao;
-import com.realestatemanagement.dto.BookStandardRoomRequest;
-import com.realestatemanagement.dto.CommonApiResponse;
-import com.realestatemanagement.dto.StandardRentBookingResponse;
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.StandardRentBooking;
-import com.realestatemanagement.entity.StandardRentPayment;
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.service.PropertyService;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.BookingPaymentStatus;
-import com.realestatemanagement.utility.Constants.BookingPaymentType;
-import com.realestatemanagement.utility.Constants.BookingStatus;
-import com.realestatemanagement.utility.Constants.UserRole;
-import com.realestatemanagement.utility.Helper;
+import com.smartpropertysolution.dao.StandardRentBookingDao;
+import com.smartpropertysolution.dao.StandardRentPaymentDao;
+import com.smartpropertysolution.dto.BookStandardRoomRequest;
+import com.smartpropertysolution.dto.CommonApiResponse;
+import com.smartpropertysolution.dto.StandardRentBookingResponse;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.StandardRentBooking;
+import com.smartpropertysolution.entity.StandardRentPayment;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.service.PropertyService;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.BookingPaymentStatus;
+import com.smartpropertysolution.utility.Constants.BookingPaymentType;
+import com.smartpropertysolution.utility.Constants.BookingStatus;
+import com.smartpropertysolution.utility.Constants.UserRole;
+import com.smartpropertysolution.utility.Helper;
 
 @Component
 public class StandardBookingResource {

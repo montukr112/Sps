@@ -1,6 +1,6 @@
-package com.realestatemanagement.dto;
+package com.smartpropertysolution.dto;
 
-import com.realestatemanagement.pg.RazorPayPaymentRequest;
+import com.smartpropertysolution.pg.RazorPayPaymentRequest;
 
 public class UserWalletUpdateResponse extends CommonApiResponse {
 

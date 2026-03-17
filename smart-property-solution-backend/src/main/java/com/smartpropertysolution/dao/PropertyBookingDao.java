@@ -1,4 +1,4 @@
-package com.realestatemanagement.dao;
+package com.smartpropertysolution.dao;
 
 import java.util.List;
 
@@ -6,11 +6,11 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.PropertyBooking;
-import com.realestatemanagement.entity.PropertyRoomDetail;
-import com.realestatemanagement.entity.PropertySharedRoomBedDetail;
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.PropertyBooking;
+import com.smartpropertysolution.entity.PropertyRoomDetail;
+import com.smartpropertysolution.entity.PropertySharedRoomBedDetail;
+import com.smartpropertysolution.entity.User;
 
 @Repository
 public interface PropertyBookingDao extends JpaRepository<PropertyBooking, Integer> {

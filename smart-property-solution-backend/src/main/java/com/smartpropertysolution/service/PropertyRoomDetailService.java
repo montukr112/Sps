@@ -1,6 +1,6 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
-import com.realestatemanagement.entity.PropertyRoomDetail;
+import com.smartpropertysolution.entity.PropertyRoomDetail;
 
 public interface PropertyRoomDetailService {
 

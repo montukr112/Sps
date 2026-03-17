@@ -1,4 +1,4 @@
-package com.realestatemanagement.config;
+package com.smartpropertysolution.config;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -6,9 +6,9 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Component;
 
-import com.realestatemanagement.entity.User;
-import com.realestatemanagement.service.UserService;
-import com.realestatemanagement.utility.Constants.ActiveStatus;
+import com.smartpropertysolution.entity.User;
+import com.smartpropertysolution.service.UserService;
+import com.smartpropertysolution.utility.Constants.ActiveStatus;
 
 @Component
 public class CustomUserDetailsService implements UserDetailsService {

@@ -1,12 +1,12 @@
-package com.realestatemanagement.dao;
+package com.smartpropertysolution.dao;
 
 import java.util.List;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.realestatemanagement.entity.StandardRentPayment;
-import com.realestatemanagement.entity.StandardRentBooking;
+import com.smartpropertysolution.entity.StandardRentPayment;
+import com.smartpropertysolution.entity.StandardRentBooking;
 
 @Repository
 public interface StandardRentPaymentDao extends JpaRepository<StandardRentPayment, Integer> {

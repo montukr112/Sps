@@ -1,4 +1,4 @@
-package com.realestatemanagement.config;
+package com.smartpropertysolution.config;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -8,7 +8,7 @@ import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.User;
 
 
 public class CustomUserDetails implements UserDetails {

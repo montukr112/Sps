@@ -1,4 +1,4 @@
-package com.realestatemanagement.entity;
+package com.smartpropertysolution.entity;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 

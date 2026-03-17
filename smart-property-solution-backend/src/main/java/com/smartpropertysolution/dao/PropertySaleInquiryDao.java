@@ -1,4 +1,4 @@
-package com.realestatemanagement.dao;
+package com.smartpropertysolution.dao;
 
 import java.util.List;
 
@@ -7,9 +7,9 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
-import com.realestatemanagement.entity.Property;
-import com.realestatemanagement.entity.PropertySaleInquiry;
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.Property;
+import com.smartpropertysolution.entity.PropertySaleInquiry;
+import com.smartpropertysolution.entity.User;
 
 @Repository
 public interface PropertySaleInquiryDao extends JpaRepository<PropertySaleInquiry, Integer> {

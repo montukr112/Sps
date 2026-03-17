@@ -1,8 +1,8 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
 import java.util.List;
 
-import com.realestatemanagement.entity.User;
+import com.smartpropertysolution.entity.User;
 
 public interface UserService {
 

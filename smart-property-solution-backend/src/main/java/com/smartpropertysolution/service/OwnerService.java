@@ -1,6 +1,6 @@
-package com.realestatemanagement.service;
+package com.smartpropertysolution.service;
 
-import com.realestatemanagement.entity.Owner;
+import com.smartpropertysolution.entity.Owner;
 
 public interface OwnerService {
 
