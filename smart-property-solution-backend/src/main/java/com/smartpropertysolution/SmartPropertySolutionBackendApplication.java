@@ -31,7 +31,7 @@ public class SmartPropertySolutionBackendApplication implements CommandLineRunne
 	@Override
 	public void run(String... args) throws Exception {
 
-		User admin = this.userService.getUserByEmailIdAndRoleAndStatus("demo.admin@demo.com",
+		User admin = this.userService.getUserByEmailIdAndRoleAndStatus("montuyd.admin@demo.com",
 				UserRole.ROLE_ADMIN.value(), ActiveStatus.ACTIVE.value());
 
 		if (admin == null) {
@@ -39,8 +39,8 @@ public class SmartPropertySolutionBackendApplication implements CommandLineRunne
 			LOG.info("Admin not found in system, so adding default admin");
 
 			User user = new User();
-			user.setEmailId("demo.admin@demo.com");
-			user.setPassword(passwordEncoder.encode("123456"));
+			user.setEmailId("montuyd.admin@demo.com");
+			user.setPassword(passwordEncoder.encode("7777777"));
 			user.setRole(UserRole.ROLE_ADMIN.value());
 			user.setStatus(ActiveStatus.ACTIVE.value());
 
