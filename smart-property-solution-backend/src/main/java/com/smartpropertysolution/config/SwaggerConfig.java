@@ -16,8 +16,8 @@ public class SwaggerConfig {
 	@Bean
 	public OpenAPI springShopOpenAPI() {
 		return new OpenAPI()
-				.info(new Info().title("PG Management System Application")
-				.description("PG Management System Application using Spring Boot 3")
+				.info(new Info().title("Smart Property Solution")
+				.description("Smart Property Solution Application using Spring Boot 3")
 				.version("v0.0.1")
 				.license(new License()
 				.name("Apache 2.0")
